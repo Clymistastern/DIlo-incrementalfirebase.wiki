@@ -69,7 +69,7 @@ Pembuatan Singleton pada script yang dibuat.
 | Platform : | Desktop, Window 10 |
 | Programming Language | C# |
 ## 3.Technical Feature
-## 3.1 Fitur A
+## 3.1 Pssive koin/Autocollect koin
 Pada game ini,Koin akan selalu ditambah dengan cara klik/tap pada area permainan/playfield namun akan membuang waktu untuk mengumpulkan koin sebanyak banyaknya
 ### 3.1.1 Solution 1
 Game di berikan fitur upgrade penambahan koin,dengan ini user mampu meningkatkan system passive koin.Dengan ini user dapat mendapatkan koin passive yang lebih banyak dari sebelum upgrade.
@@ -77,6 +77,14 @@ Game di berikan fitur upgrade penambahan koin,dengan ini user mampu meningkatkan
 Di dalam game,Ada fitu passive koin atau auto collect.Dengan ini user dapat mendapat koin dengan tanpa melakukan sesuatu hanya dengan menunggu koin sampai terkumpul.
 ### 3.1.3 Selected Implementation
 Kedua solusi memiliki sisi fun terhadap user yang meningkatkan kemampuan klcik dalam mengumpulkan koin dengan atau tidak berinteraksi ke game.
+## 3.2 Data Saving
+Menyimpan data game Ketika game tidak mengulang dari awal lagi.
+### 3.2.1 Solution 1
+Menyimpan data ke local saat pemain memainkan game secara offline agar menyimpan data lebih cepat
+### 3.2.2 Solution 2
+Menyimpan data ke cloud firebase saat memainkan game secara online agar jika storage di computer/android hilang masih ada di database firebase
+### 3.2.3 Selected Implementation
+Kedua solusi bagus karena data bisa di simpan dengan cepat dengan local dan data ke cloud saat bermain perangkat lain atau clear storage device
 ## 4.Technical Design
 ## 4.1 Class Diagram
 ## 4.2 Activity Diagram
