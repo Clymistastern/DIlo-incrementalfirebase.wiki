@@ -1,2 +1,84 @@
-### Techincal Design Document
-***
+# Techincal Design Document Incremental Game(Firebase/Local)
+
+## Content version History
+| Time  | Ver | Author | Changes |
+| ------------- | ------------- | ------------- | ------------- |
+| 11 - 9 - 2021  | 0.0  | Charly J.A | Initial Document |
+| 02 - 10 - 2921 | 0.1  | Charly J.A | Penambahan repository baru,gitignore,readme,penambahan 2 branch(local dan firebase) dan penambahan fitur untuk menyimpan local dan memaluli firebase       |
+
+## Table of Content
+1. Introduction  
+1.1. Purpose & Objective  
+1.2. Project Scope  
+2. Technical Overview  
+2.1. Target System Requirements  
+2.2. Tools Used  
+2.3. Engines & Middleware  
+2.4. File Format  
+2.5. Technical Code  
+3. Technical Feature  
+3.1. Feature A  
+3.2. Feature B  
+4. Technical Design  
+4.1. System Architecture  
+4.2. Class Diagram  
+4.3. Database Diagram  
+5. Administrative Data  
+5.1. Server  
+5.2. Database  
+5.3. Other  
+6. Reusable Codes  
+6.1. FB Module  
+6.2. Blablabla Module  
+7. Other Notes  
+
+## 1. Introduction
+Incremental game adalah game yang cara bermainnya di klik.Game ini merupakan yang gameplaynya terdiri atas pemain yang melakukan Tindakan simple yaitu dengan mengklik berulang terus menerus agar mendapat koin dan menupgrade koin yang bisa di ambil.
+
+## 1.1 Purpose & Objective
+Target dari game incremental ini untuk para user casual terutama penggemar passive kliker.Game ini dapat di mainkan di sela – sela waktu para user.Tujuan utama game ini untuk mendapatkan score dan mengupgrade agar koin yang di dapat bertambah banyak walaupun passive sampai tidak ada batasnya.
+
+## 1.2 Project Scope
+Pada game ini mengimplementasikan fitur – fitur sebagai berikut :
+* Area permainan/playfield dengan klik mengunakan mouse.
+* Koin
+* Passive koin/koin otomatis
+* Upgrade/peningkatan resource
+* Papan pencapaian koin
+
+## 2. Technical Overview
+## 2.1 Target System Requirements
+Platform/OS: Desktop, Window 10  
+RAM: 16 gb  
+## 2.2 Tool Used
+| User | Tool | Use |
+| ------------- | ------------- | ------------- |
+| Prog  | Unity | Ver 2018.3.f1 |
+| Prog | Visual Studio Code | 1.60.1 |
+## 2.3 Engines & Middleware
+Pembuatan Singleton pada script yang dibuat.
+## 2.4 File Format
+| File Type | Extension | Description |
+| ------------- | ------------- | ------------- |
+| Asset | .png | Sprite used in game |
+| Script | .cs | Scripts used by unity |
+## 2.5 Technical Code
+### 2.5.1 Technical specification
+| Type | Description |
+| ------------- | ------------- |
+| Platform : | Desktop, Window 10 |
+| Programming Language | C# |
+## 3.Technical Feature
+## 3.1 Fitur A
+Pada game ini,Koin akan selalu ditambah dengan cara klik/tap pada area permainan/playfield namun akan membuang waktu untuk mengumpulkan koin sebanyak banyaknya
+### 3.1.1 Solution 1
+Game di berikan fitur upgrade penambahan koin,dengan ini user mampu meningkatkan system passive koin.Dengan ini user dapat mendapatkan koin passive yang lebih banyak dari sebelum upgrade.
+### 3.1.2 Solution 2
+Di dalam game,Ada fitu passive koin atau auto collect.Dengan ini user dapat mendapat koin dengan tanpa melakukan sesuatu hanya dengan menunggu koin sampai terkumpul.
+### 3.1.3 Selected Implementation
+Kedua solusi memiliki sisi fun terhadap user yang meningkatkan kemampuan klcik dalam mengumpulkan koin dengan atau tidak berinteraksi ke game.
+## 4.Technical Design
+## 
+
+
+
