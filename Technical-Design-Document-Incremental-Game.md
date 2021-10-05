@@ -78,7 +78,33 @@ Di dalam game,Ada fitu passive koin atau auto collect.Dengan ini user dapat mend
 ### 3.1.3 Selected Implementation
 Kedua solusi memiliki sisi fun terhadap user yang meningkatkan kemampuan klcik dalam mengumpulkan koin dengan atau tidak berinteraksi ke game.
 ## 4.Technical Design
-## 
-
-
-
+## 4.1 Class Diagram
+## 4.2 Activity Diagram
+## 5 Administrative Data
+## 5.1 Server
+| Item | Value | Note |
+| ------------- | ------------- | ------------- |
+| Host Ip | | |
+| Domain Name | | |
+| Username | | |
+| Password | | |
+## 5.2 Database
+| Item | Value | Note |
+| ------------- | ------------- | ------------- |
+| Host Ip | | |
+| Domain Name | | |
+| Server Username | | |
+| Server Password | | |
+| DB Username | | |
+| DB Password | | |
+## 5.3 Other
+| Item | Value | Note |
+| ------------- | ------------- | ------------- |
+| Google Store Account | | |
+| Apple Developer Id | | |
+| Username | | |
+| Password | | |
+## 6. Reusable Codes
+## 6.1 Modul A
+### 6.1.1
+## 6.2
