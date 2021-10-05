@@ -80,7 +80,7 @@ Kedua solusi memiliki sisi fun terhadap user yang meningkatkan kemampuan klcik d
 ## 4.Technical Design
 ## 4.1 Class Diagram
 ## 4.2 Activity Diagram
-
+![dqaw](https://user-images.githubusercontent.com/68793983/136063752-c85e77a0-9701-4d1f-955b-8ba1715d14e6.png)
 ## 5 Administrative Data
 ## 5.1 Server
 | Item | Value | Note |
