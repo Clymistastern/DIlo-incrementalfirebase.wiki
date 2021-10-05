@@ -80,6 +80,7 @@ Kedua solusi memiliki sisi fun terhadap user yang meningkatkan kemampuan klcik d
 ## 4.Technical Design
 ## 4.1 Class Diagram
 ## 4.2 Activity Diagram
+
 ## 5 Administrative Data
 ## 5.1 Server
 | Item | Value | Note |
