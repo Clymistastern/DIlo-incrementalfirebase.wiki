@@ -28,9 +28,16 @@
 5.2. Database  
 5.3. Other  
 6. Reusable Codes  
-6.1. FB Module  
-6.2. Blablabla Module  
-7. Other Notes  
+6.1. UserDataManager.Progress.Gold  
+6.1.1. Description  
+6.1.2. How to Use  
+6.2. GameManager.AddGold(Double value)  
+6.2.1. Description  
+6.2.2. How to Use  
+6.3. UserDataManager.Save(bool uploadToCloud = false)  
+6.3.1. Description  
+6.3.2. How to Use  
+
 
 ## 1. Introduction
 Incremental game adalah game yang cara bermainnya di klik.Game ini merupakan yang gameplaynya terdiri atas pemain yang melakukan Tindakan simple yaitu dengan mengklik berulang terus menerus agar mendapat koin dan menupgrade koin yang bisa di ambil.
