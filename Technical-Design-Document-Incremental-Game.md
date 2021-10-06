@@ -29,9 +29,7 @@
 4.2. Class Diagram  
 4.3. Database Diagram  
 5. Administrative Data  
-5.1. Server  
-5.2. Database  
-5.3. Other  
+5.1. Server/cloud database  
 6. Reusable Codes  
 6.1. UserDataManager.Progress.Gold  
 6.1.1. Description  
