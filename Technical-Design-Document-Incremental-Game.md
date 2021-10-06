@@ -4,7 +4,7 @@
 | Time  | Ver | Author | Changes |
 | ------------- | ------------- | ------------- | ------------- |
 | 11 - 9 - 2021  | 0.0  | Charly J.A | Initial Document |
-| 02 - 10 - 2921 | 0.1  | Charly J.A | Penambahan repository baru,gitignore,readme,penambahan 2 branch(local dan firebase) dan penambahan fitur untuk menyimpan local dan memaluli firebase       |
+| 02 - 10 - 2021 | 1.0  | Charly J.A | Penambahan repository baru,gitignore,readme,penambahan 2 branch(local dan firebase) dan penambahan fitur untuk menyimpan local dan memaluli firebase       |
 
 ## Table of Content
 1. Introduction  
@@ -17,8 +17,13 @@
 2.4. File Format  
 2.5. Technical Code  
 3. Technical Feature  
-3.1. Feature A  
-3.2. Feature B  
+3.1 Passive koin/Autocollect koin  
+3.1.1 Solution 1  
+3.1.2 Solution 2  
+3.1.3 Selected Implementation  
+3.2.1 Solution 1  
+3.2.2 Solution 2  
+3.2.3 Selected Implementation  
 4. Technical Design  
 4.1. System Architecture  
 4.2. Class Diagram  
@@ -78,7 +83,7 @@ Pembuatan Singleton pada script yang dibuat.
 | Platform : | Desktop, Window 10 |
 | Programming Language | C# |
 ## 3.Technical Feature
-## 3.1 Pssive koin/Autocollect koin
+## 3.1 Passive koin/Autocollect koin
 Pada game ini,Koin akan selalu ditambah dengan cara klik/tap pada area permainan/playfield namun akan membuang waktu untuk mengumpulkan koin sebanyak banyaknya
 ### 3.1.1 Solution 1
 Game di berikan fitur upgrade penambahan koin,dengan ini user mampu meningkatkan system passive koin.Dengan ini user dapat mendapatkan koin passive yang lebih banyak dari sebelum upgrade.
