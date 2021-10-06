@@ -92,29 +92,12 @@ Kedua solusi bagus karena data bisa di simpan dengan cepat dengan local dan data
 ## 4.2 Activity Diagram
 ![dqaw](https://user-images.githubusercontent.com/68793983/136063752-c85e77a0-9701-4d1f-955b-8ba1715d14e6.png)
 ## 5 Administrative Data
-## 5.1 Server
+## 5.1 server/cloud database
 | Item | Value | Note |
 | ------------- | ------------- | ------------- |
-| Host Ip | | |
-| Domain Name | | |
-| Username | | |
-| Password | | |
-## 5.2 Database
-| Item | Value | Note |
-| ------------- | ------------- | ------------- |
-| Host Ip | | |
-| Domain Name | | |
-| Server Username | | |
-| Server Password | | |
-| DB Username | | |
-| DB Password | | |
-## 5.3 Other
-| Item | Value | Note |
-| ------------- | ------------- | ------------- |
-| Google Store Account | | |
-| Apple Developer Id | | |
-| Username | | |
-| Password | | |
+| Host Ip | Dyanamic ip | ip firebase berubah - ubah |
+| Domain Name | gs://dilo---incremental-game-4007c.appspot.com | Storage Firebase |
+| Google Firebase Account | charly.535180137@stu.untar.ac.id | Email Firebase |
 ## 6. Reusable Codes
 ## 6.1 Modul A
 ### 6.1.1
