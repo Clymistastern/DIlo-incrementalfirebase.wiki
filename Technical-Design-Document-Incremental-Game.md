@@ -89,7 +89,7 @@ Menyimpan data ke cloud firebase saat memainkan game secara online agar jika sto
 Kedua solusi bagus karena data bisa di simpan dengan cepat dengan local dan data ke cloud saat bermain perangkat lain atau clear storage device
 ## 4.Technical Design
 ## 4.1 Class Diagram
-![classdiagramchar](https://user-images.githubusercontent.com/68793983/136179490-31c282cb-1424-438f-a710-bb55346b50f9.png)
+![classdiagramchar](https://user-images.githubusercontent.com/68793983/136179988-62d76af2-515b-4a60-8b4d-15fe33cc6cfd.png)
 ## 4.2 Activity Diagram
 ![dqaw](https://user-images.githubusercontent.com/68793983/136063752-c85e77a0-9701-4d1f-955b-8ba1715d14e6.png)
 ## 5 Administrative Data
