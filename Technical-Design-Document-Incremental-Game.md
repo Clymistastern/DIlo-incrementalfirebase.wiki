@@ -89,6 +89,7 @@ Menyimpan data ke cloud firebase saat memainkan game secara online agar jika sto
 Kedua solusi bagus karena data bisa di simpan dengan cepat dengan local dan data ke cloud saat bermain perangkat lain atau clear storage device
 ## 4.Technical Design
 ## 4.1 Class Diagram
+![classdiagramchar](https://user-images.githubusercontent.com/68793983/136179490-31c282cb-1424-438f-a710-bb55346b50f9.png)
 ## 4.2 Activity Diagram
 ![dqaw](https://user-images.githubusercontent.com/68793983/136063752-c85e77a0-9701-4d1f-955b-8ba1715d14e6.png)
 ## 5 Administrative Data
@@ -98,7 +99,20 @@ Kedua solusi bagus karena data bisa di simpan dengan cepat dengan local dan data
 | Host Ip | Dyanamic ip | ip firebase berubah - ubah |
 | Domain Name | gs://dilo---incremental-game-4007c.appspot.com | Storage Firebase |
 | Google Firebase Account | charly.535180137@stu.untar.ac.id | Email Firebase |
-## 6. Reusable Codes
-## 6.1 Modul A
-### 6.1.1
-## 6.2
+## 6	Reusable Codes
+## 6.1	UserDataManager.Progress.Gold
+### 6.1.1	Description
+Modul ini digunakan untuk menyimpan nilai koin emas dalam game ini. Jika pemain terus mengklik koin, nilai modul dapat meningkat, dan jika nilai modul digunakan untuk membeli/mengupgrade item, nilai modul dapat berkurang.
+### 6.1.2	How to Use
+Gunakan modul ini ketika kita ingin menambah atau mengurangi koin emas dalam permainan. Modul ini juga dapat digunakan untuk perbandingan harga komoditas. Contoh: jika nilai modul ini lebih kecil dari harga barang, maka kita tidak dapat membeli barang tersebut.
+## 6.2	GameManager.AddGold(Double value)
+### 6.2.1	Description
+Modul ini digunakan untuk menambahkan nilai koin emas ke dalam game. Saat memanggil modul ini, nilai modul UserDataManager.Progress.Gold otomatis akan meningkat sesuai dengan nilai parameter, dan menyimpan pencapaian pemain dengan memanggil modul UserDataManager.Save(bool uploadToCloud = false).
+### 6.2.2	How to Use
+Gunakan modul ini saat kita ingin menambah/mengurangi koin emas di dalam game. Contoh penggunaannya adalah memanggil modul GameManager.Instance.AddGold (-upgradeCost) di skrip TapArea.CS setelah mengupgrade item, yang akan mengurangi nilai koin emas dalam game.
+## 6.3	UserDataManager.Save(bool uploadToCloud = false)
+### 6.3.1	Description
+Modul ini digunakan untuk menyimpan pencapaian pemain ke penyimpanan lokal dan cloud. Dalam modul ini, Anda dapat memilih apakah akan menyimpan pencapaian pemain di cloud, tergantung pada nilai parameter itu sendiri.
+### 6.3.2	How to Use
+Bila ingin menyimpan suatu pencapaian pemain ke cloud atau local storage, maka kita tinggal memanggil modul tersebut. Apabila kita ingin menyimpannya ke cloud storage maka tinggal kasih nilai true pada parameter dalam modul.
+
