@@ -55,6 +55,7 @@ RAM: 16 gb
 | ------------- | ------------- | ------------- |
 | Prog  | Unity | Ver 2018.3.f1 |
 | Prog | Visual Studio Code | 1.60.1 |
+| Prog | Firebase | 8.3.0 |
 ## 2.3 Engines & Middleware
 Pembuatan Singleton pada script yang dibuat.
 ## 2.4 File Format
@@ -62,6 +63,7 @@ Pembuatan Singleton pada script yang dibuat.
 | ------------- | ------------- | ------------- |
 | Asset | .png | Sprite used in game |
 | Script | .cs | Scripts used by unity |
+| json | .json | file used by firebase |
 ## 2.5 Technical Code
 ### 2.5.1 Technical specification
 | Type | Description |
